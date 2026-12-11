@@ -15,7 +15,7 @@ This project aims to compare deterministic and stochastic optimization approache
 
 | Three Atoms | Four Atoms |
 | :---: | :---: |
-| <img src="images/three_atoms.png" width="350"> | <img src="images/four_atoms.png" width="350"> |
+| <img src="three_atoms.png" width="350"> | <img src="four_atoms.png" width="350"> |
 | Equilateral triangle | Regular tetrahedron |
 
 
