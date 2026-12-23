@@ -65,7 +65,8 @@ minimum becomes increasingly challenging due to the
 non-convex nature of the objective function and the
 increasing complexity of atomic configurations.
  
-## Optimal Atomic Configurations
+### Optimal Atomic Configurations (N=3, N=4)
+
 
 | Three Atoms | Four Atoms |
 | :---: | :---: |
