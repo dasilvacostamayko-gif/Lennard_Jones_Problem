@@ -13,10 +13,19 @@ This project aims to compare deterministic and stochastic optimization approache
 
 ## Function to optimize
 
-$$\frac{x^2+1}{2}$$
+We consider $X_1,X_2,X_3,...,X_N \in \mathbb{R^{3}}$ atoms placed on a 3D space. There potential interaction can be model by:
+$$
 
 ## Gradient Descent
 
+$$
+V(\mathbf{x}_1,\ldots,\mathbf{x}_N)
+=4\varepsilon\sum_{i=1}^{N-1}\sum_{j=i+1}^{N}
+\left[
+\left(\frac{\sigma}{r_{ij}}\right)^{12}
+-\left(\frac{\sigma}{r_{ij}}\right)^6
+\right]
+$$
 
 
 ## Optimal Atomic Configurations
