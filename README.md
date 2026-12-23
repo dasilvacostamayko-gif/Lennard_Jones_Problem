@@ -36,7 +36,7 @@ LJ_N(X_1,\ldots,X_N)
 
 We can tackles the case where N = 2, which corresponds to when we have two atoms interacting.
 
-<img src="PotentialOfTwoAtoms.png" width="350"> | <img src="four_atoms.png" width="350">
+<img src="PotentialOfTwoAtoms.png" width="350"> 
 
 To ensure a physically realistic model, we assume that
 atoms, which are represented as points in three-dimensional
@@ -55,6 +55,16 @@ Therefore, we introduce two parameters:
 
  Throughout this study, we assume that $r \in (0,1]$.
 
+For $N=2$, the theoretical optimal distance is $r=1$.
+Indeed, the potential function is continuous and strictly
+convex on $(0,1]$, which makes it easier to determine its
+unique global minimum on this interval.
+
+As mentioned earlier, when $N>4$, determining the global
+minimum becomes increasingly challenging due to the
+non-convex nature of the objective function and the
+increasing complexity of atomic configurations.
+ 
 ## Optimal Atomic Configurations
 
 | Three Atoms | Four Atoms |
