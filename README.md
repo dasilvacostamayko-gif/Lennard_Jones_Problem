@@ -11,6 +11,14 @@ The objective of this project is to numerically determine low-energy atomic conf
 
 This project aims to compare deterministic and stochastic optimization approaches in terms of convergence, computational efficiency, and their ability to find low-energy configurations.
 
+## Function to optimize
+
+$$\frac{x^2+1}{2}$$
+
+## Gradient Descent
+
+
+
 ## Optimal Atomic Configurations
 
 | Three Atoms | Four Atoms |
