@@ -13,16 +13,27 @@ This project aims to compare deterministic and stochastic optimization approache
 
 ## Function to optimize
 
-We consider $X_1,X_2,X_3,...,X_N \in \mathbb{R^{3}}$ atoms placed on a 3D space. There potential interaction can be model by:
+We consider a system of $N$ atoms whose positions are
+represented by $X_1, X_2, \ldots, X_N \in \mathbb{R}^3$.
+
+The pairwise interaction between two atoms is modeled
+by the normalized Lennard-Jones potential:
 
 $$
 V(r)=\frac{1}{r^{12}}-\frac{2}{r^6}
 $$
 
+where $r$ denotes the Euclidean distance between two atoms.
+
+The total potential energy of the system is therefore given by:
+
 $$
 LJ_N(X_1,\ldots,X_N)
 =\sum_{1\leq i<j\leq N} V(\|X_i-X_j\|)
 $$
+
+The objective is to find the spatial configuration that
+minimizes the total potential energy of the system.
 
 
 ## Optimal Atomic Configurations
