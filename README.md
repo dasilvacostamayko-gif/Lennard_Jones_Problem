@@ -13,21 +13,7 @@ This project aims to compare deterministic and stochastic optimization approache
 
 ## Function to optimize
 
-We consider $N$ atoms whose positions are
-$X_1,\ldots,X_N \in \mathbb{R}^3$.
 
-The pairwise interaction is modeled by:
-
-$$
-V(r)=\frac{1}{r^{12}}-\frac{2}{r^6}
-$$
-
-The total potential energy is given by:
-
-$$
-LJ_N(X_1,\ldots,X_N)
-=\sum_{1\leq i<j\leq N} V(\lVert X_i-X_j\rVert)
-$$
 
 ## Optimal Atomic Configurations
 
