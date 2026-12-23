@@ -32,7 +32,28 @@ LJ_N(X_1,\ldots,X_N)
 =\sum_{1\leq i\lt j\leq N} V(\lVert X_i-X_j\rVert)
 ```
 
-### Case N = 2:
+### Case N = 2
+
+We can tackles the case where N = 2, which corresponds to when we have two atoms interacting.
+
+<img src="PotentialOfTwoAtoms.png" width="350"> | <img src="four_atoms.png" width="350">
+
+To ensure a physically realistic model, we assume that
+atoms, which are represented as points in three-dimensional
+space, cannot occupy the same position.
+
+We also assume that when the distance between two atoms
+exceeds a certain threshold, their interaction becomes
+negligible.
+
+Therefore, we introduce two parameters:
+
+- $r_{\min} \in \mathbb{R}_{+}^{*}$: the minimum allowed
+  distance between two atoms.
+- $r_{\max} \in \mathbb{R}_{+}^{*}$: the cutoff distance
+  beyond which interactions are neglected.
+
+ Throughout this study, we assume that $r \in (0,1]$.
 
 ## Optimal Atomic Configurations
 
