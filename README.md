@@ -14,18 +14,16 @@ This project aims to compare deterministic and stochastic optimization approache
 ## Function to optimize
 
 We consider $X_1,X_2,X_3,...,X_N \in \mathbb{R^{3}}$ atoms placed on a 3D space. There potential interaction can be model by:
-$$
-
-## Gradient Descent
 
 $$
-V(\mathbf{x}_1,\ldots,\mathbf{x}_N)
-=4\varepsilon\sum_{i=1}^{N-1}\sum_{j=i+1}^{N}
-\left[
-\left(\frac{\sigma}{r_{ij}}\right)^{12}
--\left(\frac{\sigma}{r_{ij}}\right)^6
-\right]
+V(r)=\frac{1}{r^{12}}-\frac{2}{r^6}
 $$
+
+$$
+LJ_N(X_1,\ldots,X_N)
+=\sum_{1\leq i<j\leq N} V(\|X_i-X_j\|)
+$$
+
 
 
 ## Optimal Atomic Configurations
