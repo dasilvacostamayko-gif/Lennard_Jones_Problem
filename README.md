@@ -73,4 +73,28 @@ increasing complexity of atomic configurations.
 | <img src="three_atoms.png" width="350"> | <img src="four_atoms.png" width="350"> |
 | Equilateral triangle | Regular tetrahedron |
 
+## Gradient Descent Algorithm
+
+**Input:** Initial point $X_0$, step size $\alpha > 0$,
+tolerance $\varepsilon > 0$.
+
+1. Initialize $k=0$.
+2. While the stopping criterion is not satisfied, update:
+
+```math
+X_{k+1}=X_k-\alpha\nabla f(X_k)
+```
+
+3. Set $k \leftarrow k+1$ and repeat.
+
+**Stopping criterion:**
+
+```math
+\lVert\nabla f(X_k)\rVert\leq\varepsilon
+```
+
+**Output:** $X_k$.
+
+
+
 
