@@ -13,6 +13,20 @@ This project aims to compare deterministic and stochastic optimization approache
 
 ## Function to optimize
 
+We consider a system of $N$ atoms whose positions are
+represented by $X_1, X_2, \ldots, X_N \in \mathbb{R}^3$.
+
+The pairwise interaction between two atoms is modeled
+by the normalized Lennard-Jones potential:
+
+```math
+V(r)=\frac{1}{r^{12}}-\frac{2}{r^6}
+```
+
+where $r$ denotes the Euclidean distance between two atoms.
+
+The total potential energy of the system is given by:
+
 ```math
 LJ_N(X_1,\ldots,X_N)
 =\sum_{1\leq i\lt j\leq N} V(\lVert X_i-X_j\rVert)
