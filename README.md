@@ -15,15 +15,13 @@ This project aims to compare deterministic and stochastic optimization approache
 
 We consider $X_1,X_2,X_3,...,X_N \in \mathbb{R^{3}}$ atoms placed on a 3D space. There potential interaction can be model by:
 
+$$
+V(r)=\frac{1}{r^{12}}-\frac{2}{r^6}
+$$
 
 $$
 LJ_N(X_1,\ldots,X_N)
 =\sum_{1\leq i<j\leq N} V(\|X_i-X_j\|)
-$$
-
-where
-$$
-V(r)=\frac{1}{r^{12}}-\frac{2}{r^6}
 $$
 
 
