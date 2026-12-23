@@ -13,7 +13,10 @@ This project aims to compare deterministic and stochastic optimization approache
 
 ## Function to optimize
 
-
+```math
+LJ_N(X_1,\ldots,X_N)
+=\sum_{1\leq i\lt j\leq N} V(\lVert X_i-X_j\rVert)
+```
 
 ## Optimal Atomic Configurations
 
