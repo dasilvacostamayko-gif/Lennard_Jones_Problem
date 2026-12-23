@@ -29,7 +29,6 @@ LJ_N(X_1,\ldots,X_N)
 =\sum_{1\leq i<j\leq N} V(\lVert X_i-X_j\rVert)
 $$
 
-
 ## Optimal Atomic Configurations
 
 | Three Atoms | Four Atoms |
