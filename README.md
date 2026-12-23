@@ -95,6 +95,37 @@ X_{k+1}=X_k-\alpha\nabla f(X_k)
 
 **Output:** $X_k$.
 
+## Simulated Annealing Algorithm
+
+**Input:** Initial point $X_0$, initial temperature $T_0$,
+minimum temperature $T_{\min}$, cooling factor $0 \lt \alpha \lt 1$.
+
+1. Initialize $X=X_0$ and $T=T_0$.
+2. While $T \gt T_{\min}$:
+   - Generate a random neighboring solution $Y$.
+   - Compute the energy difference:
+
+```math
+\Delta E=f(Y)-f(X)
+```
+
+   - Accept the new solution with probability:
+
+```math
+P(X \to Y)=\min\left(1,\exp\left(-\frac{\Delta E}{T}\right)\right)
+```
+
+   - If accepted, set $X \leftarrow Y$.
+   - Update the temperature:
+
+```math
+T \leftarrow \alpha T
+```
+
+3. Return the best solution encountered during the algorithm.
+
+**Output:** $X_{\mathrm{best}}$.
+
 
 
 
